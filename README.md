@@ -44,3 +44,4 @@ represents a **100 × 100 real-space scan**, with a **512 × 512 diffraction pat
 > The reciprocal-space dimensions must come first for use in GMS.
 
 ---
+<img width="1178" height="691" alt="load_npy_into_GMS" src="https://github.com/user-attachments/assets/5ad1a122-0c9d-4093-b5fc-fc1ae0c92f32" />
